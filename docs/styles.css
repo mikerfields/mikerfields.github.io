@@ -1,0 +1,23 @@
+:root {
+  --accent: #00ff66;
+}
+
+/* Links */
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: #66ff99;
+}
+
+/* Code block border */
+pre code {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+/* Active sidebar item */
+.sidebar .active > a {
+  color: var(--accent) !important;
+}

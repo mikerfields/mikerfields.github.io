@@ -1,0 +1,9 @@
+---
+title: "Mike's Notes"
+---
+
+Technical documentation & study notes covering range of certs.
+
+Use the sidebar to navigate through different topics, or use the search function to find specific content.
+
+[About the author](https://mikerfields.com)

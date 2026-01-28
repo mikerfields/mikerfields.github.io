@@ -1,0 +1,15 @@
+.Rproj.user
+.Rhistory
+.RData
+/.quarto/
+**/*.quarto_ipynb
+
+# R Project files
+*.Rproj
+
+# Design guide (not for public)
+.designguide.qmd
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,104 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - CNAME
+
+website:
+  page-navigation: true
+  reader-mode: false
+  title: "Mike's Notes"
+  site-url: "https://notes.mikerfields.com/"
+
+  page-footer:
+    background: "#242424"
+    right: "Published by Michael Fields, 2026"
+    left: ""
+
+
+  sidebar:
+    background: dark
+    logo: ""
+    pinned: true
+    align: center
+
+    style: "docked"
+    search: true
+    collapse-level: 2
+    contents:
+      - href: index.qmd
+        text: Welcome
+
+      - section: CCNP Enterprise
+        contents:
+          - href: cisco/ccnp/CCNP-Enterprise.qmd
+            text: Overview
+
+          - section: ENCOR (350-401)
+            contents:
+              - cisco/ccnp/encor/AAA.qmd
+              - cisco/ccnp/encor/uRPF.qmd
+              - cisco/ccnp/encor/CoPP.qmd
+              - cisco/ccnp/encor/IPv6 First Hop Security.qmd
+
+              - section: Routing Fundamentals
+                contents:
+                  - cisco/ccnp/encor/EIGRP.qmd
+                  - cisco/ccnp/encor/OSPF.qmd
+                  - cisco/ccnp/encor/BGP.qmd
+
+              - section: Infrastructure Services
+                contents:
+                  - cisco/ccnp/encor/SNMP.qmd
+                  - cisco/ccnp/encor/Syslog.qmd
+                  - cisco/ccnp/encor/DHCP.qmd
+                  - cisco/ccnp/encor/IP SLA & Tracking.qmd
+                  - cisco/ccnp/encor/Netflow.qmd
+
+              - section: VPN & Tunneling (ENCOR Level)
+                contents:
+                  - cisco/ccnp/encor/IPsec & GRE VPN.qmd
+
+              - section: Automation & Programmability
+                contents:
+                  - cisco/ccnp/encor/Ansible.qmd
+                  - cisco/ccnp/encor/APIs.qmd
+                  - cisco/ccnp/encor/Python.qmd
+
+          - section: ENARSI (300-410)
+            contents:
+              - cisco/ccnp/enarsi/Redistribution.qmd
+              - cisco/ccnp/enarsi/PBR.qmd
+              - cisco/ccnp/enarsi/VRF.qmd
+
+              - section: Advanced VPN & Tunneling
+                contents:
+                  - cisco/ccnp/enarsi/DMVPN.qmd
+                  - cisco/ccnp/enarsi/MPLS.qmd
+                  - cisco/ccnp/enarsi/IPsec & GRE VPN.qmd
+
+      - section: Azure
+        contents:
+          - azure/Azure Basics (AZ-900).qmd
+          - azure/Azure Network (AZ-700).qmd
+
+      - section: Palo Alto
+        contents:
+          - palo-alto/Palo Alto Concepts & Links.qmd
+
+      - section: Linux
+        contents:
+          - linux/Linux.qmd
+
+
+format: 
+  html: 
+    theme: 
+      light: flatly 
+      dark: darkly 
+    css: styles.css 
+    fontsize: 1.1em 
+    linestretch: 1.5
+
+filters:
+  - quarto
