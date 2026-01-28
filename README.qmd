@@ -1,9 +1,7 @@
 # Mike's Notes
-
 A collection of technical notes covering CCNP Enterprise, Azure, Palo Alto, Automation & more.
 
+## Site
+(https://notes.mikerfields.com)
+
 Built with [Quarto](https://quarto.org/).
-
-## Live Site
-
-[notes.mikerfields.com](https://notes.mikerfields.com)
